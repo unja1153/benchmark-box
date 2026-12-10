@@ -76,7 +76,7 @@ dialog input,dialog textarea{width:100%;background:transparent;border:1px solid 
   <div class="dlgbtn"><button type="button" class="btn" id="cx">취소</button><button class="btn pri">저장</button></div>
  </form>
 </dialog>
-<script src="data.js"></script>
+<script>document.write('<script src="data.js?t='+Date.now()+'"><\/script>')</script>
 <script>
 (function(){
 var LS='bench.v1';
