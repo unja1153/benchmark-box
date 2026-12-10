@@ -25,7 +25,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
-.thumb{aspect-ratio:16/10;background:var(--line) center/cover no-repeat;display:block}
+.thumb{aspect-ratio:16/10;background:var(--line) top center/cover no-repeat;display:block}
 .thumb.none{display:grid;place-items:center;color:var(--mut);font-size:13px}
 .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
 .body h2{font-size:16px;margin:0}
@@ -109,7 +109,7 @@ function render(){
   return '<article class="card" data-id="'+esc(x.id)+'">'+
    (x.thumb?'<a class="thumb" href="'+esc(x.url)+'" target="_blank" rel="noopener" style="background-image:url('+esc(x.thumb)+')"></a>':'<a class="thumb none" href="'+esc(x.url)+'" target="_blank" rel="noopener">미리보기 없음</a>')+
    '<div class="body"><h2><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.title)+'</a></h2>'+
-   '<div class="host">'+esc(host(x.url))+(x.added?' · '+esc(x.added)+' 추가':'')+'</div>'+
+   '<div class="host">'+esc(host(x.url))+(x.added?' · '+esc(x.added)+' 추가':'')+(x.copy?' · <a href="'+esc(x.copy)+'" target="_blank" rel="noopener" style="color:var(--ac)">저장본</a>':'')+'</div>'+
    '<div class="tags">'+(x.tags||[]).map(function(t){return '<span class="tag">'+esc(t)+'</span>'}).join('')+'</div>'+
    (x.points&&x.points.length?'<div class="lbl">배울 점</div><ul class="pts">'+x.points.map(function(p){return '<li>'+esc(p)+'</li>'}).join('')+'</ul>':'')+
    '<div class="lbl">내 메모</div><textarea class="memo" placeholder="우리 것에 어떻게 쓸지">'+esc(e.memo||'')+'</textarea>'+
