@@ -2,6 +2,23 @@
 // copy: 원본 주소가 사라질 때를 대비해 이 저장소에 따로 보관한 파일(선택)
 var BENCH = [
  {
+  id: 'kanu-winter-snow-detail',
+  title: 'KANU Winter Snow 시즌 상세페이지',
+  url: 'kanu-winter-snow.jpg',
+  copy: 'kanu-winter-snow.jpg',
+  thumb: 'kanu-winter-snow.jpg',
+  tags: ['스마트스토어', '상세페이지', '시즌 행사', '상품 구성', '패키지'],
+  status: 'todo',
+  added: '2026-12-16',
+  points: [
+    '긴 세로형 상세페이지 첫 화면에서 Winter Snow 행사명과 기간을 크게 보여 주며 시즌 분위기를 바로 전달',
+    '빨강 패키지와 초록·아이보리 배경을 반복해 겨울 시즌 상품군의 색을 일관되게 통일',
+    '모델 컷, 단독 상품 컷, 패키지 묶음 컷을 번갈아 배치해 상품 특징과 선물용 이미지를 함께 전달',
+    '혜택·구성·가격 정보를 카드형 블록으로 나누고 관련 상품을 이어 붙여 추가 구매까지 유도',
+    '상세페이지 하단에 다른 상품 목록과 가격을 촘촘히 보여 주어 한 번에 비교하고 고르게 함'
+  ]
+ },
+ {
   id: 'nutrione-holiday-intro',
   title: 'NUTRIONE 홀리데이 세일 인트로 (움직이는 GIF)',
   url: 'https://shop-phinf.pstatic.net/20261126_159/17956705196151BRXj_GIF/%EC%9D%B8%ED%8A%B8%EB%A1%9C.gif?type=w860',
